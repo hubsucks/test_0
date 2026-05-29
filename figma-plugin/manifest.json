@@ -1,0 +1,7 @@
+{
+  "name": "HomeVariation Export",
+  "id": "kakaobank-home-variation-export",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"]
+}
